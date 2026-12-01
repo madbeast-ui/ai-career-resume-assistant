@@ -1,0 +1,77 @@
+Python Career and Interview Guide
+
+Python Fundamentals:
+Learn variables, data types, conditional statements, loops, functions, lists, dictionaries, and exception handling.
+
+Object-Oriented Programming:
+Understand classes, objects, inheritance, encapsulation, and polymorphism.
+
+SQL Fundamentals:
+Practise SELECT queries, filtering, sorting, joins, grouping, and aggregate functions.
+
+AI and Machine Learning:
+Understand supervised learning, unsupervised learning, classification, regression, model evaluation, and overfitting.
+
+Interview Preparation:
+Practise explaining concepts in your own words. Solve coding problems, discuss your projects honestly, and prepare examples of how you solved technical challenges.
+
+Resume Improvement:
+Highlight relevant technical skills, academic projects, internships, and certifications. Use clear bullet points and describe your actual contributions without inventing experience.
+
+Git and GitHub:
+Git is a version control system that tracks changes to files and helps developers work on projects. Learn how to initialize a repository, check status, stage changes, commit changes, and view project history. GitHub is an online platform for hosting Git repositories and collaborating with others. Learn how to create a repository, push code, write a README file, and keep API keys and other secrets out of public repositories.
+
+HR and Technical Interview Preparation:
+
+HR Interview Preparation:
+Prepare a clear self-introduction covering your education, relevant skills, projects, and career goals. Practise explaining your strengths with honest examples. Prepare to discuss why you want the role, how you learn new skills, how you handle challenges, and how you work with others. Be honest about your experience and areas you are still learning. Listen carefully, answer clearly, and ask relevant questions about the role when appropriate.
+
+Technical Interview Preparation:
+Review the fundamentals related to the job, including programming concepts, data structures, problem-solving, databases, and relevant AI/ML concepts when required. Practise explaining your approach before presenting a solution. Test your code with simple examples and edge cases. Be ready to explain the purpose, tools, your personal contribution, challenges, and limitations of each project on your resume. If you do not know an answer, say so honestly and explain how you would investigate or learn it.
+
+Resume and Project Guidance:
+
+Resume Writing:
+Tailor your resume to the job description by highlighting relevant skills, education, projects, internships, and certifications. Use clear section headings, consistent formatting, and concise bullet points. Start bullet points with action verbs and explain what you personally did. Include keywords from the job description only when they accurately describe your skills or experience. Check spelling, grammar, dates, and contact details before submitting. Never invent qualifications, employment, certifications, project outcomes, or numerical achievements.
+
+Project Description:
+Describe each project by explaining the problem it addresses, its purpose, the technologies used, and your personal contribution. Mention important features, challenges you encountered, and how you addressed them. Include results or measurable improvements only when you have evidence for them. For team projects, distinguish your own work from the contributions of other team members. Be prepared to explain the design choices, limitations, and possible future improvements during an interview.
+
+Project Portfolio:
+Organize project files clearly and write a README that explains the project's purpose, features, technologies, setup instructions, and usage. Include screenshots or demonstrations when appropriate. Keep passwords, API keys, private data, and other secrets out of public repositories. Test setup instructions and remove unnecessary temporary files before sharing the project.
+
+Job Search for Freshers:
+
+Finding Suitable Roles:
+Identify a few target roles that match your education, interests, current skills, and career goals. Search using relevant job titles and related terms. Check company career pages and reputable job platforms. Read the responsibilities and eligibility criteria instead of relying on the job title alone. Verify the employer, application link, location, employment type, experience requirements, and application deadline when available.
+
+Understanding Job Descriptions:
+Separate mandatory requirements from preferred or optional skills. Identify the main responsibilities, required qualifications, technical skills, communication skills, and relevant tools. Compare these requirements with your actual education, projects, internships, certifications, and skills. Apply when the role is a reasonable match, even if you do not meet every preferred requirement, but do not misrepresent your qualifications or ignore mandatory eligibility criteria.
+
+Skill Gap Analysis:
+Create a list of skills required for a target role and mark each as Demonstrated, Developing, or Not Yet Learned. For every demonstrated skill, identify real evidence such as a project, coursework, internship, or practical exercise. Prioritize important gaps that appear in multiple relevant job descriptions. Build practical projects or complete exercises to develop skills and demonstrate progress. Review your skill gaps periodically as your knowledge and target roles change.
+
+Applications and Tracking:
+Tailor your resume to each relevant role using accurate keywords from the job description. Keep a record of the company, role title, application date, job link, required skills, application status, and follow-up date. Follow the employer's official application instructions. Research the employer before interviews and prepare to explain how your actual skills and projects relate to the role.
+
+Job Search Safety:
+Verify vacancies through official company career pages whenever possible. Be cautious of recruiters or employers who demand money for a job offer, interview, or guaranteed placement. Do not share passwords, OTPs, banking PINs, or unnecessary sensitive information. Never fabricate experience, qualifications, or skills to meet job requirements.
+
+Python Coding Interview Preparation:
+Review variables, data types, conditions, loops, functions, lists, dictionaries, strings, and exception handling. Practise writing small programs and explaining your approach. Learn basic data structures such as arrays or lists, stacks, queues, linked lists, trees, and hash maps. Practise searching, sorting, counting frequencies, and string manipulation. Test solutions with normal inputs, empty inputs, boundary cases, and invalid inputs when relevant. Explain time and space complexity at a level appropriate for the role.
+
+AI and Machine Learning Fundamentals:
+Understand the difference between artificial intelligence, machine learning, and generative AI. Supervised learning uses labelled examples, while unsupervised learning finds patterns in data without target labels. Classification predicts categories, and regression predicts numerical values. Split data into training and testing sets to evaluate performance on unseen examples. Overfitting occurs when a model learns training data too closely and performs poorly on new data. Learn basic evaluation metrics appropriate to the task, data preparation, feature selection, and the importance of representative, high-quality data. Do not claim practical experience with a model or framework unless you have actually used it.
+
+SQL Interview Preparation:
+Practise SELECT, WHERE, ORDER BY, DISTINCT, GROUP BY, HAVING, aggregate functions, and joins. Understand primary keys, foreign keys, NULL values, and basic database relationships. Learn how INNER JOIN and LEFT JOIN differ. Practise filtering rows, grouping records, finding duplicates, and summarizing data. Test queries on sample tables and explain what each query returns. Learn subqueries and common table expressions when ready.
+
+Resume Tailoring and ATS Basics:
+Read each job description and identify required qualifications, responsibilities, technical skills, and preferred skills. Use relevant keywords naturally when they accurately describe your abilities. Use clear headings, consistent formatting, and readable text. Avoid keyword stuffing, hidden text, fabricated skills, and unsupported achievements. Review the final document for spelling, dates, contact information, and formatting. No format can guarantee that an applicant tracking system will accept or rank a resume highly.
+
+Career Planning and Application Tracking:
+Choose target roles based on your goals, qualifications, and current skills. Compare several relevant job descriptions to identify repeated requirements and important skill gaps. Track company, job title, official application link, application date, required skills, status, and follow-up date. Prioritize mandatory eligibility criteria and verify vacancies through official company career pages where possible. Never pay a recruiter for a guaranteed job offer, and never share passwords or OTPs.
+
+Project Portfolio and Interview Practice:
+For each portfolio project, explain the problem, purpose, technologies, features, your individual contribution, challenges, and limitations. Include only outcomes you can support with evidence. Write a README with the project overview, prerequisites, setup instructions, and usage examples. Remove secrets and private data before publishing code. Practise explaining project decisions, debugging steps, and what you would improve next. If you do not know an interview answer, acknowledge the gap and describe how you would investigate it.
+
